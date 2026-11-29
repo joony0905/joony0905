@@ -11,10 +11,10 @@ I'm interested in bridging finance and technology through software engineering a
 - Republic of Korea Air Force | <sub> Operations & Administrative Support (2022.07 ~ 2024.04)</sub>
 
 
-- Big Data Analysis (BDA) | <sub> 10th Cohort Member (2025.03 ~ 2025.08) · [Website](https://bdaprogram.oopy.io/)</sub>
+- BigData Artificial Intelligence (BDAI) | <sub> 10th Cohort Member (2025.03 ~ 2025.08) · [Website](https://bdaprogram.oopy.io/)</sub>
 
 - Open Source Contribution
-  - Hugging Face LightEval (IFEval-Ko) | <sub>**(2026.10 ~ 2026.11)** · [PR #1503](https://github.com/huggingface/lighteval/pull/1503)</sub>
+  - Hugging Face LightEval (IFEval-Ko) | <sub>(2026.10 ~ 2026.11) · [PR #1503](https://github.com/huggingface/lighteval/pull/1503)</sub>
 
 ## 📚 Stacks
 
