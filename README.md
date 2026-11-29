@@ -1,6 +1,6 @@
 # Hi, I'm Yejun 👋
 
-I'm interested in bridging finance and technology through software engineering.
+I'm interested in bridging finance and technology through software engineering and AI.
 
 ## 👨‍💻 About Me
 
